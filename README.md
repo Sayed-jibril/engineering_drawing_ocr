@@ -20,7 +20,7 @@ Technical engineering drawings mix dense geometric linework, rotated callouts, t
 ### Architecture
 
 <div align="center">
-  <img src="./assets/architecture.svg" alt="Engineering Drawing OCR Architecture" width="100%" />
+  <img src="./assets/architecture.svg?v=2" alt="Engineering Drawing OCR Architecture" width="100%" />
 </div>
 
 ---
